@@ -33,4 +33,4 @@ $string['defaultimage_help'] = 'Optionales Bild für Kurse ohne gespeicherten Fe
 $string['image'] = 'Kursbild';
 $string['image_help'] = 'Laden Sie ein PNG-, JPEG- oder GIF-Bild hoch (höchstens 10 MiB und 16 Millionen Pixel). Das Entfernen des Bildes speichert einen leeren Wert.';
 $string['invalidimage'] = 'Laden Sie genau ein gültiges lokales PNG-, JPEG- oder GIF-Bild mit höchstens 10 MiB und 16 Millionen Pixeln hoch.';
-$string['privacy:metadata'] = 'Die Bildwerte werden vom Moodle-Subsystem für benutzerdefinierte Felder verwaltet und beschrieben. Dieses Plugin ergänzt Export und Löschung der zugehörigen Dateien.';
+$string['privacy:metadata'] = 'Die Bildwerte werden vom Moodle-Subsystem für nutzerdefinierte Felder verwaltet und beschrieben. Dieses Plugin ergänzt Export und Löschung der zugehörigen Dateien.';
